@@ -9,4 +9,4 @@ Your data is stored securely and is never sold or shared with third parties.
 Data is collected only with your explicit consent and can be deleted 
 at any time from within the app.
 
-Contact: your@email.com
+Contact: your@gmail.com
